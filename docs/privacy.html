@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chính sách bảo mật — Orin Launcher</title>
+<style>
+  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:#050810; color:#e6f7ff; }
+  .wrap { max-width:820px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { color:#00e5ff; letter-spacing:1px; }
+  h2 { color:#ff1b6b; margin-top:32px; font-size:1.15rem; }
+  p,li { color:#c7dbef; line-height:1.8; }
+  a { color:#00e5ff; }
+  .muted { color:#5c7a99; font-family:ui-monospace,monospace; font-size:.85rem; }
+  code { color:#00e5ff; }
+  table { width:100%; border-collapse:collapse; margin-top:12px; }
+  th,td { text-align:left; padding:8px 10px; border:1px solid rgba(0,229,255,.2); color:#c7dbef; }
+  th { color:#00e5ff; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="muted"><a href="./index.html">← Orin Launcher</a></p>
+    <h1>Chính sách bảo mật</h1>
+    <p class="muted">Cập nhật lần cuối: 19/06/2026</p>
+
+    <p><strong>Orin Launcher</strong> (gói <code>com.thanhtruc.orinlauncher</code>, do SaiGon Tech Lab phát hành) tôn trọng quyền riêng tư của bạn. Chính sách này mô tả dữ liệu chúng tôi xử lý và lý do.</p>
+
+    <h2>1. Dữ liệu chúng tôi xử lý</h2>
+    <table>
+      <tr><th>Dữ liệu</th><th>Mục đích</th><th>Lưu ở đâu</th></tr>
+      <tr><td>Định danh thiết bị ẩn danh (UUID tự tạo)</td><td>Lưu trạng thái VIP &amp; đồng bộ cấu hình</td><td>Thiết bị + máy chủ của chúng tôi</td></tr>
+      <tr><td>Mã giao dịch mua hàng (purchase token)</td><td>Xác minh gói VIP với Google Play</td><td>Máy chủ của chúng tôi</td></tr>
+      <tr><td>Cấu hình launcher (theme, bố cục, thư mục)</td><td>Đồng bộ giữa các thiết bị (VIP)</td><td>Thiết bị + máy chủ (nếu bật đồng bộ)</td></tr>
+      <tr><td>Danh sách ứng dụng đã cài</td><td>Hiển thị &amp; mở ứng dụng trên màn hình chính</td><td>Chỉ trên thiết bị</td></tr>
+    </table>
+
+    <h2>2. Dữ liệu chúng tôi KHÔNG thu thập</h2>
+    <ul>
+      <li>Không thu thập tên, email, số điện thoại, danh bạ hay tin nhắn.</li>
+      <li>Không thu thập vị trí GPS.</li>
+      <li>Danh sách ứng dụng đã cài <strong>không</strong> rời khỏi thiết bị của bạn.</li>
+    </ul>
+
+    <h2>3. Quyền truy cập (permissions)</h2>
+    <ul>
+      <li><code>INTERNET</code> — tải tin tức và đồng bộ cấu hình VIP.</li>
+      <li><code>QUERY_ALL_PACKAGES</code> — liệt kê ứng dụng đã cài để hiển thị trên launcher (yêu cầu cốt lõi của một home launcher).</li>
+      <li><code>com.android.vending.BILLING</code> — xử lý mua gói VIP qua Google Play.</li>
+    </ul>
+
+    <h2>4. Dịch vụ bên thứ ba</h2>
+    <ul>
+      <li><strong>Google Play Billing</strong> — xử lý thanh toán; tuân theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách bảo mật của Google</a>.</li>
+      <li><strong>Quảng cáo</strong> (bản miễn phí) — có thể dùng mã quảng cáo của Google; gỡ khi nâng cấp VIP.</li>
+      <li><strong>Nguồn tin RSS</strong> — chỉ tải tiêu đề/ảnh công khai để hiển thị; không gửi dữ liệu cá nhân của bạn.</li>
+    </ul>
+
+    <h2>5. Lưu trữ &amp; bảo mật</h2>
+    <p>Dữ liệu trên máy chủ chỉ gồm định danh ẩn danh, trạng thái VIP và blob cấu hình. Phiên làm việc dùng token (JWT). Chúng tôi áp dụng biện pháp hợp lý để bảo vệ dữ liệu, nhưng không có hệ thống nào an toàn tuyệt đối.</p>
+
+    <h2>6. Xóa dữ liệu</h2>
+    <p>Gỡ cài đặt Ứng dụng sẽ xóa dữ liệu cục bộ trên thiết bị. Để yêu cầu xóa dữ liệu lưu trên máy chủ (gắn với định danh thiết bị), vui lòng liên hệ email bên dưới.</p>
+
+    <h2>7. Trẻ em</h2>
+    <p>Ứng dụng không hướng đến trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+    <h2>8. Thay đổi chính sách</h2>
+    <p>Chính sách có thể được cập nhật; phiên bản mới sẽ được đăng tại trang này kèm ngày cập nhật.</p>
+
+    <h2>9. Liên hệ</h2>
+    <p>Email: <a href="mailto:minhtu.bk14@gmail.com">minhtu.bk14@gmail.com</a></p>
+
+    <p class="muted">© 2026 SaiGon Tech Lab</p>
+  </div>
+</body>
+</html>
